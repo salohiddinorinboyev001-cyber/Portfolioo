@@ -1,0 +1,104 @@
+.resume-section{
+     margin-left: 500px;
+    margin-top: 50px;
+}
+
+.resume h2{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.resume .linya{
+   border: 1.9px solid rgb(20,157,221);
+   width: 50px;
+   margin-top: 15px;
+   margin-bottom: 15px;
+
+}
+.resume p{
+   line-height: 1.5;
+   font-size: 18px;
+   margin-bottom: 50px;
+}
+
+
+.johnson{
+    display: flex;
+    gap: 30px;
+}
+
+
+.sumary h3{
+    font-size: 30px;
+}
+.brand{
+    margin-top: 10px;
+}
+.brand h4{
+    font-size: 24px;
+    color: rgb(104,105,106);
+    margin-bottom: 7px;
+}
+
+.brand p{
+    line-height: 1.5;
+    font-size: 17px;
+}
+
+.brand ul{
+    font-size: 18px;
+    margin-top: 18px;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.fine h4{
+    font-size: 24px;
+     color: rgb(104,105,106);
+     margin-bottom: 10px;
+     margin-top: 10px;
+}
+
+.fine .of{
+ font-size: 17px;
+ margin-top: 14px;
+ margin-bottom: 20px;
+}
+
+.fine .qui{
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.fine ul{
+    line-height: 2;
+    font-size: 17px;
+}
+
+
+.sumary{
+  position: relative; 
+}
+
+
+.sumary::before {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 100%;
+  background: #149DDD;
+  top: 0;
+  left: -30px; 
+}
+
+.sumary::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #149DDD;
+  background: #fff;
+  border-radius: 50%;
+  top: 0;
+  left: -38px; 
+}

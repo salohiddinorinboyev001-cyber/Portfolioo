@@ -1,0 +1,81 @@
+.about-section{
+    margin-left: 500px;
+    margin-top: 50px;
+}
+
+.about h2{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.about .linya{
+   border: 1.9px solid rgb(20,157,221);
+   width: 50px;
+   margin-top: 15px;
+   margin-bottom: 15px;
+
+}
+.about p{
+   line-height: 1.5;
+   font-size: 18px;
+}
+
+.main-img img{
+    border: 1px solid rgb(159, 156, 156);
+    width: 400px;
+    margin-top: 40px;
+    padding: 2px;
+}
+
+.about-img {
+    display: flex;
+}
+
+.web-developer{
+    margin-left: 40px;
+    
+}
+
+.web-developer h2{
+   margin-top: 35px;
+   margin-bottom: 35px;
+   font-size: 30px;
+}
+
+.web-developer p{
+    margin-bottom: 30px;
+}
+.my-self{
+    display: flex;
+    gap: 200px;
+}
+.my-self ul{
+   margin-left: 15px ;
+   
+}
+
+.my-selfs ul li{
+    padding-top: 20px;
+    font-size: 20px;
+}
+
+.officiis{
+    font-size: 18px;
+    line-height:1.6;
+    margin-top: 20px;
+}
+
+.smail{
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-around;
+    margin-right: 300px;
+}
+.clients{
+    font-size: 20px;
+    margin-top: 100px;
+}
+
+.clients i{
+    font-size: 50px;
+}

@@ -1,0 +1,106 @@
+.main-contact {
+    margin-left: 500px;
+    margin-top: 50px;
+
+}
+
+.contacts h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+}
+
+.contacts .linya {
+    border: 1.9px solid rgb(20, 157, 221);
+    width: 50px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+}
+
+.contacts p {
+    font-size: 18px;
+    margin-bottom: 50px;
+}
+
+.location {
+    display: flex;
+    gap: 100px;
+}
+
+
+.adress {
+    display: flex;
+
+}
+
+.adress div {
+    margin-bottom: 50px;
+}
+
+.maps a img {
+    width: 450px;
+    height: 300px;
+}
+
+.locations {
+
+    box-shadow: 0 4px 8px 0 rgb(246, 246, 246), 0 6px 20px 0 rgb(246, 246, 246);
+}
+
+#loc {
+    height: 650px;
+    width: 500px;
+}
+
+#loc div {
+    margin: 18px;
+}
+
+.locations form {
+    height: 650px;
+    width: 750px;
+}
+
+.your {
+    display: flex;
+    margin-top: 30px;
+    margin-left: 30px;
+    gap: 40px;
+
+}
+
+.yours input {
+    width: 320px;
+    height: 40px;
+
+}
+
+.subjects input {
+    width: 685px;
+    height: 40px;
+
+}
+
+.subjects{
+    margin-left: 30px;
+    margin-top: 30px;
+}
+.message{
+    margin-left: 30px;
+    margin-top: 30px;
+}
+textarea{
+    width: 685px;
+    height: 300px;
+}
+
+button{
+    height: 50px;
+    width: 180px;
+    border-radius: 30px;
+    background-color:rgb(20,157,221) ;
+    color: white;
+    border: none;
+    margin-top: 40px;
+    margin-left: 300px;
+}
